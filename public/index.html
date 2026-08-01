@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SceneShelf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">SceneShelf</h2>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#add">Add Movie</a></li>
+                <li><a href="#movies">My List</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Your Personal
+                    <span>Movie Watchlist</span>
+                </h1>
+
+                <p>
+                    Save your favorite movies, organize what you've watched,
+                    and keep track of what comes next—all in one beautiful place.
+                </p>
+
+                <a href="#add" class="hero-btn">
+                    Add Your First Movie
+                </a>
+
+            </div>
+
+        </section>
+    </header>
+
+    <main>
+
+        <section class="add-movie" id="add">
+
+            <div class="section-title">
+                <h2>Add a Movie</h2>
+                <p>Fill in the details below to add a new movie.</p>
+            </div>
+
+            <form id="movieForm">
+
+                <div class="input-group">
+
+                    <label for="title">Movie Title</label>
+                    <input
+                        type="text"
+                        id="title"
+                        placeholder="Interstellar"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="genre">Genre</label>
+                    <input
+                        type="text"
+                        id="genre"
+                        placeholder="Sci-Fi"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <label for="status">Status</label>
+
+                    <select id="status">
+
+                        <option value="Pending">
+                            Pending
+                        </option>
+
+                        <option value="Watched">
+                            Watched
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <button id="addMovie" type="submit">
+                    + Add Movie
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="movie-section" id="movies">
+
+            <div class="section-title">
+                <h2>Your Watchlist</h2>
+                <p>Your movies will appear below.</p>
+            </div>
+
+            <div id="movieList" class="movie-grid">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h2>SceneShelf</h2>
+
+        <p>
+            Built with HTML • CSS • JavaScript • Express.js
+        </p>
+
+        <small>
+            © 2026 Humaira Subhan. All Rights Reserved.
+        </small>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
